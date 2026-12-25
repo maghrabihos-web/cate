@@ -638,7 +638,7 @@ function getFormInputValues()
                       var sqlUpdateComJSONForm = `{"tableName":"company", "columnAndValueString":"${comTableUpdFields}",
                                           "whereClo":"com_name", "whereValue":"'${comDataAfterUpd[1]}'"}`; 
                       var jsonFormat =`{"sqlUpdateComJSONForm":${sqlUpdateComJSONForm},"comUpdsInJSONForm":${comUpdsInJSONForm}}`;
-                      fetch("./updateComInfo", 
+                      fetch("/server/updateComInfo", 
                               { method: "POST",body:jsonFormat },
                               { headers: {'Content-Type': 'application/json'},}  //'multipart/form-dat'    
                             )
@@ -706,7 +706,7 @@ function getFormInputValues()
                         var jsonFormat = `{"pKeyTableName":"company","fKeyTableName":"images",
                                            "pKeyClo":"id","fKeyClo":"company_id",
                                             "whereClo":"com_name", "whereValue":"'${comNameForDel}'"}` 
-                        fetch("./deleteComInfo", 
+                        fetch("/server/deleteComInfo", 
                                 { method: "POST",body:jsonFormat },
                                 { headers: {'Content-Type': 'application/json'},}  //'multipart/form-dat'    
                               )
