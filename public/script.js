@@ -920,7 +920,7 @@ function setInputTextEnabled(inputArray)
 
             // Fourth Send the AJAX request using XMLHttpRequest
             const xhr = new XMLHttpRequest();
-            xhr.open("POST","/server/addComToDB");
+            xhr.open("POST","/Server/addComToDB");
 
           /*  xhr.upload.onprogress = (event) => {
                 const progress = (event.loaded / event.total) * 100;
